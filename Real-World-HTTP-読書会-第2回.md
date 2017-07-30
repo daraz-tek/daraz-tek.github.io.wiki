@@ -31,6 +31,9 @@
 - 共通鍵暗号のビット、 256ビットで量子コンピュータからの攻撃に対する耐性
 - `OPTIONS` , `TRACE` , `CONNECT` 不遇メソッド三銃士
 - continue , chunk とか Web フレームワークで実装は厳しいよねぇ
+
+## 第5章ふりかえり
+
 - `Content-Disposition:` の `filename*=utf8'' ファイル名` に闇を感じる (edited)
 - comet とかまだあるんかな?
 - SOAP: しんぷるおぶじぇくとｗｗｗｗ
