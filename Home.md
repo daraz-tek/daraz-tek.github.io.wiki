@@ -17,5 +17,5 @@ Welcome to the daraz-tek.github.io wiki!
 
 ----
 
-[[CDL会場情報メモ]]
-[[CDLの問い合わせのてんぷら]]
+- [[CDL会場情報メモ]]
+- [[CDLの問い合わせのてんぷら]]
