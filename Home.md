@@ -1,5 +1,6 @@
 Welcome to the daraz-tek.github.io wiki!
 
+- [[読書会ログ]]
 # 読書会ログ
 
 ## エリック・エヴァンスのドメイン駆動設計読書会
